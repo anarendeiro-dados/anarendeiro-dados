@@ -54,5 +54,5 @@ Explora os meus projetos abaixo clicando nos links para abrir os dashboards inte
 ---
 
 ### 📫 Vamos conversar?
-Tens interesse em saber mais sobre a modelação destes projetos ou procuras alguém para dar vida aos teus dados? Encontra-me no **(https://www.linkedin.com/in/ana-cristina-rendeiro-8667a327/)**!
+Tens interesse em saber mais sobre a modelação destes projetos ou procuras alguém para dar vida aos teus dados? Encontra-me no **https://www.linkedin.com/in/ana-cristina-rendeiro-8667a327/**!
 
